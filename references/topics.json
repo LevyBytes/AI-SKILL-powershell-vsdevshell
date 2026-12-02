@@ -72,12 +72,6 @@
       "file": "references/ps51-pitfalls-checklist.md",
       "summary": "Open when checking PowerShell 5.1 syntax, native invocation, developer tools, encoding, and artifact routing before a change.",
       "keywords": ["preflight reviews", "script edits", "generated script validation", "build-wrapper checks"]
-    },
-    {
-      "topic": "Reference Language Selection",
-      "file": "references/languages.md",
-      "summary": "Open when you need a language version of this skill's references other than English.",
-      "keywords": ["reference language", "translated references", "language selection"]
     }
   ]
 }

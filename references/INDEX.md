@@ -16,4 +16,3 @@ Choose the script, environment, or validation task.
 | Validation and AST Checks | Open when checking PowerShell syntax, generated scripts, JSON or JSONL, smoke-test results, or output artifacts. | [Validation and AST Checks](validation-and-ast-checks.md) |
 | VS Code PowerShell Sessions and Tasks | Open when selecting the PowerShell engine in VS Code or configuring task arguments and working directories. | [VS Code PowerShell Sessions and Tasks](vscode-powershell-tasks.md) |
 | PowerShell 5.1 Pitfalls Checklist | Open when checking PowerShell 5.1 syntax, native invocation, developer tools, encoding, and artifact routing before a change. | [PowerShell 5.1 Pitfalls Checklist](ps51-pitfalls-checklist.md) |
-| Reference Language Selection | Open when you need a language version of this skill's references other than English. | [Reference Language Selection](languages.md) |

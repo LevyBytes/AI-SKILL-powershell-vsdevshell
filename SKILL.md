@@ -27,10 +27,6 @@ Choose the reference for the Windows scripting or build task.
 
 Open the [reference index](references/INDEX.md) or [topic catalog](references/topics.json) when selecting a reference topic.
 
-# Language Translations
-
-[Reference Language Selection](references/languages.md)
-
 # Context For Open Source
 
 Skill reference documentation is interpreted content for use in open source projects. Check against [official documentation sources](https://learn.microsoft.com/en-us/powershell/) when dealing with defects or issues that may come up from interpreting this skill's references.
