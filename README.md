@@ -25,7 +25,7 @@ This skill covers Windows PowerShell 5.1 build scripts and wrappers: 5.1-safe sy
 | [VS Code PowerShell sessions and tasks](references/vscode-powershell-tasks.md) | Choosing the PowerShell engine in VS Code, task arguments, working directories |
 | [PowerShell 5.1 pitfalls checklist](references/ps51-pitfalls-checklist.md) | A pre-change checklist for syntax, native commands, Visual Studio tools, files, generated scripts and reporting |
 
-Examples use placeholders such as `<VSINSTALLDIR>` and `<WORK_ROOT>`; substitute the repository's paths and check the prerequisites each page lists before running them.
+Examples use placeholders such as `<VSINSTALLDIR>` and `<WORK_ROOT>` for your own paths, and each page lists its prerequisites.
 
 ## Example Queries
 
@@ -327,4 +327,7 @@ Pull requests are accepted from approved contributors. Open an issue that descri
 
 The reference pages are interpreted from the [official documentation](https://learn.microsoft.com/en-us/powershell/). Report errors by opening an issue.
 
-Licensed under **Apache-2.0**; see [LICENSE](LICENSE). This skill is part of my [Agent Kaizen](https://github.com/LevyBytes/agent-kaizen) skill library, which supports my [SAVMI](https://github.com/LevyBytes/agent-kaizen/blob/HEAD/docs/KAIZEN_SYSTEM.md) framework.
+PowerShell Developer Shell Agent Skill is dual-licensed under [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE), at your option.
+Copyright (c) 2026 David Levy (LevyBytes) and the PowerShell Developer Shell Agent Skill contributors. Required notices are in [NOTICE](NOTICE).
+
+This skill is part of my [Agent Kaizen](https://github.com/LevyBytes/agent-kaizen) skill library, which supports my [SAVMI](https://github.com/LevyBytes/agent-kaizen/blob/HEAD/docs/KAIZEN_SYSTEM.md) framework.
